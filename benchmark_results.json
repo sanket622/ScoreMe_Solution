@@ -1,0 +1,137 @@
+[
+  {
+    "config": {
+      "n": 8,
+      "K": 3,
+      "density": 0.3,
+      "seed": 1,
+      "category": "small"
+    },
+    "penalty": 44.5439,
+    "runtime_ms": 0,
+    "feasible": true,
+    "violation_reason": "",
+    "optimal_penalty": 37.58514747399761,
+    "approx_ratio": 1.185
+  },
+  {
+    "config": {
+      "n": 10,
+      "K": 4,
+      "density": 0.4,
+      "seed": 2,
+      "category": "small"
+    },
+    "penalty": 60.1961,
+    "runtime_ms": 0,
+    "feasible": true,
+    "violation_reason": "",
+    "optimal_penalty": 37.89350644295789,
+    "approx_ratio": 1.589
+  },
+  {
+    "config": {
+      "n": 12,
+      "K": 4,
+      "density": 0.5,
+      "seed": 3,
+      "category": "small"
+    },
+    "penalty": 91.6057,
+    "runtime_ms": 1,
+    "feasible": true,
+    "violation_reason": "",
+    "optimal_penalty": 79.95375517878196,
+    "approx_ratio": 1.146
+  },
+  {
+    "config": {
+      "n": 50,
+      "K": 8,
+      "density": 0.25,
+      "seed": 10,
+      "category": "medium"
+    },
+    "penalty": Infinity,
+    "runtime_ms": 173,
+    "feasible": false,
+    "violation_reason": "No feasible assignment found. Diagnostics: max_degree=17, avg_window=3.3, utilization=['46%', '50%', '78%', '54%'], edges=291",
+    "optimal_penalty": null,
+    "approx_ratio": null
+  },
+  {
+    "config": {
+      "n": 100,
+      "K": 10,
+      "density": 0.3,
+      "seed": 11,
+      "category": "medium"
+    },
+    "penalty": Infinity,
+    "runtime_ms": 707,
+    "feasible": false,
+    "violation_reason": "No feasible assignment found. Diagnostics: max_degree=41, avg_window=4.0, utilization=['47%', '48%', '55%', '79%'], edges=1499",
+    "optimal_penalty": null,
+    "approx_ratio": null
+  },
+  {
+    "config": {
+      "n": 150,
+      "K": 12,
+      "density": 0.35,
+      "seed": 12,
+      "category": "medium"
+    },
+    "penalty": Infinity,
+    "runtime_ms": 1873,
+    "feasible": false,
+    "violation_reason": "No feasible assignment found. Diagnostics: max_degree=70, avg_window=4.8, utilization=['58%', '49%', '79%', '115%'], edges=3942",
+    "optimal_penalty": null,
+    "approx_ratio": null
+  },
+  {
+    "config": {
+      "n": 200,
+      "K": 15,
+      "density": 0.4,
+      "seed": 20,
+      "category": "stress"
+    },
+    "penalty": Infinity,
+    "runtime_ms": 4479,
+    "feasible": false,
+    "violation_reason": "No feasible assignment found. Diagnostics: max_degree=97, avg_window=5.1, utilization=['63%', '53%', '85%', '105%'], edges=7936",
+    "optimal_penalty": null,
+    "approx_ratio": null
+  },
+  {
+    "config": {
+      "n": 200,
+      "K": 5,
+      "density": 0.6,
+      "seed": 21,
+      "category": "stress"
+    },
+    "penalty": Infinity,
+    "runtime_ms": 2497,
+    "feasible": false,
+    "violation_reason": "No feasible assignment found. Diagnostics: max_degree=139, avg_window=2.8, utilization=['61%', '62%', '259%', '327%'], edges=11904",
+    "optimal_penalty": null,
+    "approx_ratio": null
+  },
+  {
+    "config": {
+      "n": 200,
+      "K": 20,
+      "density": 0.1,
+      "seed": 22,
+      "category": "stress"
+    },
+    "penalty": Infinity,
+    "runtime_ms": 3021,
+    "feasible": false,
+    "violation_reason": "No feasible assignment found. Diagnostics: max_degree=37, avg_window=6.4, utilization=['47%', '47%', '67%', '81%'], edges=1974",
+    "optimal_penalty": null,
+    "approx_ratio": null
+  }
+]
